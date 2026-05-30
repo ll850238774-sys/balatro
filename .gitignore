@@ -1,0 +1,25 @@
+# ===== 通用 =====
+.DS_Store
+*.log
+.env*
+build/
+dist/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Node / Web 前端（balatro/）=====
+node_modules/
+balatro/node_modules/
+balatro/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite 缓存
+.vite/
+*.local
